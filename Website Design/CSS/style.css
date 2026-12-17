@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+.navbar{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background-color: #c0b9b9;
+}
+
+#logo img{
+    width:100px;
+    height:50px;
+    object-fit:contain;
+    
+}
+.menu nav ul{
+    display: flex;
+    
+}
+.menu nav ul li{
+    list-style: none;
+    margin-right: 10px;
+}
+
+.nav-item{
+    text-decoration: none;
+    color: #555;
+    padding: 10px 20px;
+}
+
+.primary-btn{
+    text-decoration: none;
+    background-color: #5764ec;
+    
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.hero-banner{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("../Images/bmwhtml.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.hero-content{
+    width: 50%;
+    text-align: center;
+}
+
+.row{
+    display:flex;
+    justify-content: center;
+}
+.section-title{
+    text-align: center;
+}
+.col-3{
+    width: 30%;
+    margin: 20px;
+
+}
+.services-icon{
+    font-size: 23px;
+}
+.services-box{
+    text-align: center;
+    box-shadow: #5764ec;
+    padding: 20px 10px;
+    transition: 0.5s;
+}
+.services-box:hover{
+    border-bottom: 5px solid rgb(63, 84,246);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    transform: translateY(-10px);
+}
+.read-btn{
+    text-decoration: none;
+}
+.container{
+    width: 100%;
+    margin: 0 auto;
+}
+.col-4{
+    width: 22%;
+    margin: 20px;
+}
+.testi-img{
+    width: 70px;
+    border-radius: 100%;
+    border: 3px solid #5764ec;
+}
+.testimonial-box{
+    text-align: center;
+    border: 1px solid #5764ec;
+    padding: 20px;
+    border-radius: 10px;
+}
+#services,#testimonial{
+    margin: 50px 0;
+}
+.branches{
+    display: flex;
+}
+.branches div{
+    margin: 10px;
+    /* or margin-right-20px */
+}
+.branch-list{
+    list-style: none;
+}
+footer{
+    background-color: #1c1c1c ;
+    color: #867f7f;
+    margin-top: 40px;
+    padding: 30px 0;
+}
+@media screen and (max-width: 500px)
+{
+    .hero-content{
+        width: 90%;
+    }
+    .hero-banner{
+        height: 70%;
+    }
+    .row{
+        flex-direction: column;
+    }
+    .col-3, .col-4{
+        width: 95%;
+    }
+}
+
